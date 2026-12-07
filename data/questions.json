@@ -3379,6 +3379,959 @@
           "duration": 30
         }
       ]
+    },
+    {
+      "key": "november_2026_eom",
+      "label": "November 2026 EOM",
+      "icon": "\ud83d\udcdd",
+      "questions": [
+        {
+          "question": "What's the binding deadline to report an incident to ZEVO?",
+          "options": [
+            "24 hours",
+            "48 hours",
+            "72 hours",
+            "7 days"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "How many photos are required for a valid claim?",
+          "options": [
+            "1",
+            "2",
+            "3 or more",
+            "5 or more"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "Who owns the claim and gives claim status once it's assigned?",
+          "options": [
+            "Customer Care",
+            "The host",
+            "The assigned adjuster",
+            "Ops leadership"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "Which company provides ZEVO's Physical Damage Protection Program?",
+          "options": [
+            "ClaimSorted",
+            "Continuum Mobility",
+            "Davies",
+            "Trip City"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "What is ClaimSorted's role?",
+          "options": [
+            "Insurance carrier",
+            "Third-party administrator (TPA)",
+            "Body shop network",
+            "Gig platform insurer"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "What's the deductible for a vehicle with an ACV of $40,000?",
+          "options": [
+            "$1,000",
+            "$2,500",
+            "$5,000",
+            "No deductible"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "What's the deductible for a vehicle with an ACV of $62,000?",
+          "options": [
+            "$2,500",
+            "$3,500",
+            "$5,000",
+            "Not eligible"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "A vehicle's ACV is $120,000. What happens if it's damaged?",
+          "options": [
+            "$5,000 deductible applies",
+            "$10,000 deductible applies",
+            "It's not eligible for the physical-damage benefit",
+            "The host's insurance pays the deductible"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "Which of these is generally excluded from coverage?",
+          "options": [
+            "Collision damage",
+            "Glass damage, like windshields and mirrors",
+            "Hit-and-run damage",
+            "Damage over the deductible"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "A driver had accepted an Uber ride and was heading to pickup when hit. Whose coverage applies?",
+          "options": [
+            "ZEVO's protection plan",
+            "The host's personal insurance",
+            "The gig platform's coverage",
+            "No coverage applies"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "The other driver was at fault and has insurance. Who pays for the damage?",
+          "options": [
+            "The renter, through the deductible",
+            "The other driver's insurance, with no deductible",
+            "ZEVO's protection plan",
+            "The host"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "It was a hit-and-run. Who pays the deductible?",
+          "options": [
+            "The host",
+            "ZEVO",
+            "The renter",
+            "No one"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "Damage costs less than the deductible. What should happen?",
+          "options": [
+            "No claim is needed",
+            "A claim is still filed, and the host and driver settle the cost directly",
+            "ZEVO pays the full amount",
+            "The adjuster pays the host"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "After repairs, who pays the deductible to the body shop?",
+          "options": [
+            "The guest",
+            "The host",
+            "ZEVO",
+            "The adjuster"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Who removes the guest's account freeze once the deductible balance is cleared?",
+          "options": [
+            "The claims team",
+            "The adjuster",
+            "Customer Care",
+            "The host"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "About how long do minor claims take from open to payment, internally?",
+          "options": [
+            "2 to 3 days",
+            "10 to 12 days",
+            "30 days",
+            "90 days"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "A host says their adjuster hasn't replied in a week. What should CS do first?",
+          "options": [
+            "Give them the claim status",
+            "Escalate to ops leadership",
+            "Confirm they have the right adjuster contact from the dashboard",
+            "Promise a reply within 48 hours"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "Which of these is a valid reason for CS to escalate to ops?",
+          "options": [
+            "A routine claim status question",
+            "A confirmed platform access issue blocking the claims tab",
+            "A host wanting a faster payout",
+            "A question about the deductible amount"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Why doesn't Customer Care give claim status or settlement guidance?",
+          "options": [
+            "It's too time-consuming",
+            "CS staff aren't licensed adjusters, so it creates legal exposure",
+            "Hosts prefer to call the TPA",
+            "CS can't see the claims tab"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "A guest has an open claim and wants to keep driving. What's the guidance?",
+          "options": [
+            "They can keep driving as normal",
+            "Have the guest return the car ASAP, since risk grows the longer they drive",
+            "Only the host can decide",
+            "They must pay the deductible first"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Which of the following does Customer Care never do?",
+          "options": [
+            "Point to the claims tab and adjuster contact",
+            "Remove a freeze once the balance clears",
+            "Add the deductible incidental if the host asks",
+            "Promise timelines or outcomes"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "How can glass damage over $200 be paid?",
+          "options": [
+            "In installments over 1 to 3 months",
+            "In installments over 6 months",
+            "Only in one lump sum",
+            "ZEVO covers the amount over $200"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "A vehicle is not driveable after an accident. Who arranges the tow?",
+          "options": [
+            "ZEVO, including from ZEVO lots",
+            "The adjuster",
+            "The host",
+            "The claims team"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "The renter is at fault. Who is responsible for the deductible?",
+          "options": [
+            "The host, always",
+            "ZEVO",
+            "The adjuster",
+            "The renter, though the host may choose to waive it"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "Claims opened before July 1, 2026 stay with which administrator until closed?",
+          "options": [
+            "ClaimSorted",
+            "Davies",
+            "Uber",
+            "The host's insurer"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Which statement about guest balances and freezes is correct?",
+          "options": [
+            "The claims team and adjusters can see both",
+            "Adjusters can see balances but not freezes",
+            "Neither the claims team nor adjusters can see them, so account follow-through is on Customer Care",
+            "Only the host can see them"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "A driver reports to the gig platform. What do they forward to ZEVO, and where?",
+          "options": [
+            "The platform's claim summary to ops@zevo.com with the VIN in the subject",
+            "The platform's claim summary to the adjuster only",
+            "A screenshot to Customer Care by chat",
+            "The platform's claim summary to claims@zevo.com with the claim number in the subject"
+          ],
+          "correct_index": 3,
+          "duration": 30
+        },
+        {
+          "question": "Who may drive the vehicle under program coverage?",
+          "options": [
+            "Only the named driver on the booking, with no additional-driver approval path",
+            "Anyone the renter approves",
+            "Any licensed household member",
+            "Additional drivers approved by Customer Care"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "When is the deductible incidental added to the guest's booking?",
+          "options": [
+            "As soon as the accident is reported",
+            "Once the claims team determines ZEVO's protection plan is covering the loss",
+            "When the other driver's insurer agrees to pay",
+            "After the adjuster closes the claim"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Which statement about restricted access for return is correct?",
+          "options": [
+            "It is a payment extension for the guest",
+            "It lets the guest keep driving until the balance is paid",
+            "Follow the approved return-only process, it is not a payment extension, and driving access is never granted in Repo",
+            "Any CS agent can approve it without VSG Ops"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "What is the rule on payment extensions for VSG vehicles?",
+          "options": [
+            "CS can grant a discretionary extension once per booking",
+            "There are no discretionary VSG payment extensions, and the normal grace period and paid renewals are separate",
+            "Extensions are allowed if the guest sends proof of income",
+            "Extensions are allowed with Team Lead approval"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "How many Charge Keys can be issued before escalating?",
+          "options": [
+            "One initial issue plus one reissue, then escalate",
+            "Unlimited, as long as the reason is documented",
+            "Three",
+            "No reissues are allowed"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "A payment posts but the guest's access stays blocked. Who do you escalate to?",
+          "options": [
+            "Haley",
+            "Veronica",
+            "Noah",
+            "Garron / Standard Fleet"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "A guest changed phone and carrier, so the number is different, and asks to transfer Charge Key access. Which proof is acceptable?",
+          "options": [
+            "A device settings screenshot showing their name",
+            "A phone bill or account statement showing their name and phone number",
+            "A verbal confirmation of the new number",
+            "A photo of the new phone"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "A guest syncs or pastes a Charge Key link and sees \"Sorry, that's not a valid Charge Key link!\" What is the right fix?",
+          "options": [
+            "Resend the original link",
+            "Tell the guest to remove the key and paste the same link again",
+            "Create a new key, expire the old one, and send the new link, with the guest on the latest app version",
+            "Wait 24 hours for the link to reset"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "The car will not start and the guest cannot find a start button. What do you tell them?",
+          "options": [
+            "There is no start button: once the phone unlocks the car, get in, put a foot on the brake, and shift into drive",
+            "Hold the lock button on the key card for five seconds",
+            "Reinstall the app and request a new key",
+            "Wait for a tow"
+          ],
+          "correct_index": 0,
+          "duration": 30
+        },
+        {
+          "question": "After hours, what does Standard Fleet's automatic reply say to do to alert their on-call team?",
+          "options": [
+            "Reply HELP",
+            "Call the main office line",
+            "Reply ESCALATE",
+            "Reply URGENT"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "A guest is dissatisfied at pickup. What may ZEVO do?",
+          "options": [
+            "Transfer the deposit to the new booking automatically",
+            "Close and refund the booking to enable a swap, after checking eligibility",
+            "Issue a free rental day",
+            "Nothing, pickup dissatisfaction is the guest's responsibility"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "For return or repair closeout, which is correct?",
+          "options": [
+            "Repairs must finish before closeout",
+            "Closeout waits until Claims approves repair charges",
+            "Repairs need not finish; confirm actual return, upload inspection photos, and submit supported damage incidentals",
+            "Closeout is skipped when there is damage"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "On which days are ProAction tolls uploaded?",
+          "options": [
+            "Monday and Friday",
+            "Tuesday and Thursday",
+            "Every day",
+            "Only at month end"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "Which statement about the Texas Fleet plate is correct?",
+          "options": [
+            "It applies to both rideshare and delivery",
+            "It applies to delivery only",
+            "It means a blue sticker is required",
+            "It applies to Uber rideshare only, not delivery"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "Which Charge Key app versions should renters be on?",
+          "options": [
+            "iOS 1.7.0 / Android 2.5.0",
+            "iOS 1.17.0 / Android 2.5.0",
+            "iOS 2.5.0 / Android 1.17.0",
+            "Any version works"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "What should guests be advised to do to prevent an invalid Charge Key link?",
+          "options": [
+            "Remove and re-add the key whenever it is suspended",
+            "Delete and reinstall the app",
+            "Not remove the key when it is suspended, and wait for it to sync",
+            "Restart the phone before every trip"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "What does the guest upload for the Texas Fleet plate in the Uber driver app?",
+          "options": [
+            "The registration and the plate photo as two separate uploads",
+            "The plate photo only",
+            "The registration only",
+            "The registration and plate photo combined in one image, plus the insurance card"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "The Texas Fleet plate is rejected on the first attempt. What should the guest expect?",
+          "options": [
+            "It often takes 3 or 4 tries, and if still rejected they reach a live Uber agent with the scripted message",
+            "Escalate to Garron after the first rejection",
+            "Switch to a blue sticker",
+            "Stop trying and request a refund"
+          ],
+          "correct_index": 0,
+          "duration": 30
+        },
+        {
+          "question": "A guest asks whether Uber will approve their registration. What do you do?",
+          "options": [
+            "Promise approval within 24 hours",
+            "Do not promise Uber approval; Veronica confirms whether a platform document update or physical registration item is needed",
+            "Tell them it is already approved",
+            "Tell them registration is not needed"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "What should be reviewed before a recovery is dispatched?",
+          "options": [
+            "Only the guest's payment status",
+            "The host's rating",
+            "Battery life, tire pressure, and claims flags",
+            "The VSG lot's opening hours"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "Under the shared handoff rule, what must the receiving agent do?",
+          "options": [
+            "Name who takes the next action and the update time",
+            "Close the conversation",
+            "Wait for the guest to follow up",
+            "Reassign without comment"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "Failed or incomplete tolls are found. What is the correct step?",
+          "options": [
+            "Write them off as upload failures",
+            "Charge the guest as an incidental right away",
+            "Ignore them until the next upload",
+            "Send them to Garron with the invoice and the expected versus processed counts"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "A guest disputes an incidental or fee. What is correct?",
+          "options": [
+            "Credit it immediately to close the ticket",
+            "Match photos or the invoice to the charge, and allow no unsupported charges or unapproved credits and payment plans",
+            "Set up a payment plan on your own",
+            "Reverse the charge if the guest asks twice"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "A guest with a changed phone asks for a replacement key. What is required before any key replacement?",
+          "options": [
+            "Nothing if the guest is polite",
+            "A settings screenshot",
+            "Verify the guest retains the registered phone number and provides supporting documentation, then log the request",
+            "Approval from the host"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "An extension request has a total overdue of $350. What should you do?",
+          "options": [
+            "Post it in #secret-cc-vis for management visibility",
+            "Handle it quietly with no post",
+            "Request management approval before proceeding",
+            "Reject it automatically"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "An extension request has a total overdue of $650. What should you do?",
+          "options": [
+            "Post it in #cc-extensions only",
+            "Approve it and add a note",
+            "Post it in #secret-cc-angels for visibility only",
+            "Request management approval in #secret-cc-angels before proceeding"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "A guest has multiple duplicate tickets about the same concern. What is the correct handling?",
+          "options": [
+            "Respond to every ticket separately",
+            "Close all of them",
+            "Keep the active conversation and close the others with the standard message pointing the guest to it",
+            "Leave the extras unassigned"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "A guest paid $464.45 and promised another $100 tomorrow. Which booking note is correct?",
+          "options": [
+            "Paid: $464 | Promised: $100",
+            "Paid: $464.45 | Promised: $100 tomorrow",
+            "Paid: $564.45",
+            "Paid: $464.45 or $100, per the guest"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Which item should be added when escalating to VSG?",
+          "options": [
+            "The VIN",
+            "The guest's payment card number",
+            "The host's personal phone number",
+            "Nothing beyond the booking ID"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "A guest reports a vehicle safety concern. Where should it be documented?",
+          "options": [
+            "In an Intercom internal note only",
+            "In ZOMP Vehicle Notes",
+            "In a Slack direct message",
+            "It does not need documenting once resolved"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "Which Intercom links belong in user notes whenever applicable?",
+          "options": [
+            "Guest-side links only",
+            "Host-side links only",
+            "Neither, since the conversation is already open",
+            "Both guest-side and host-side links"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "What should happen to a handled conversation?",
+          "options": [
+            "Assign it to the appropriate Team Inbox rather than leaving it Unassigned",
+            "Leave it Unassigned",
+            "Assign it to yourself",
+            "Delete it"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "How should a payment deadline be communicated to a guest?",
+          "options": [
+            "Without a time zone",
+            "In the agent's own time zone",
+            "With the applicable local time zone, for example \"by 11:00 PM CST\"",
+            "As \"end of day\""
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "An escalation is still pending when you finish the conversation. What should you do?",
+          "options": [
+            "Close it and move on",
+            "Add the case to the Tickets for Follow-Up Tracker",
+            "Tell the guest it is resolved",
+            "Leave a note only"
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "A concern still has action pending. What should you avoid?",
+          "options": [
+            "Stating that the concern is resolved",
+            "Tagging @customer-care when escalating",
+            "Adding it to the follow-up tracker",
+            "Documenting the actions taken"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "You want to leave a quick internal note for a teammate about a guest's return. How should you write it?",
+          "options": [
+            "In whatever language your teammate prefers, since guests cannot see it",
+            "In professional English",
+            "In English for the first line, then vernacular for details",
+            "In vernacular, as long as the facts are accurate"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "Your return and refund explanation was accurate and fully documented, but you used vernacular in an internal message. What can happen?",
+          "options": [
+            "Nothing, because the guest was handled correctly",
+            "A small Communication deduction only",
+            "A coaching note with no effect on the result",
+            "The ticket can be marked Auto Fail"
+          ],
+          "correct_index": 3,
+          "duration": 30
+        },
+        {
+          "question": "You are explaining the charging requirement before a vehicle return. Which term do you use for the customer?",
+          "options": [
+            "Guest",
+            "Renter",
+            "Driver",
+            "Client"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "A host follows up asking when the car can be collected. The booking ID and guest name appear earlier in the same thread. What is the best reply?",
+          "options": [
+            "\"May I have the booking ID and guest's full name?\"",
+            "\"Please start a new chat with your booking details.\"",
+            "\"Just to confirm, is this about the same booking and guest?\" using the actual ID and name",
+            "\"We will get back to you.\""
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "You told that host you would review the booking, but you cannot resolve it yet and management is already involved. What do you do?",
+          "options": [
+            "Wait for management and send nothing",
+            "Update the host, seek guidance, and endorse the case to a teammate if needed",
+            "Tell the host to collect the car now",
+            "Close the chat since it is escalated"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "Which internal note is complete enough for that pending case?",
+          "options": [
+            "\"Host followed up.\"",
+            "\"Escalated already, see Slack.\"",
+            "No note until the case is resolved",
+            "The host's request, review status, blockers, actions taken and next steps"
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "After you send the Tesla App link, the guest asks how to connect the car to their phone for music. What do you do?",
+          "options": [
+            "Send the closing message, since the extension is done",
+            "Tell them to search online",
+            "Answer the question before closing",
+            "Wait for the chat to time out"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "A guest has waited a long time for the host's answer and says it is getting late. How do you open?",
+          "options": [
+            "\"Can you pay $200?\"",
+            "\"I understand you've been waiting, and I'm sorry for the delay. Let me check your request.\"",
+            "\"The host has not replied.\"",
+            "\"Please be patient.\""
+          ],
+          "correct_index": 1,
+          "duration": 20
+        },
+        {
+          "question": "The host approves an extension. The total overdue balance is $454.95. What else is required?",
+          "options": [
+            "Nothing, host approval is enough",
+            "Ask the guest to confirm the balance, then process silently",
+            "Add a ZOMP note only",
+            "Flag it to management for visibility with the breakdown, arrangement and host approval"
+          ],
+          "correct_index": 3,
+          "duration": 30
+        },
+        {
+          "question": "After a $400 payment, the total overdue balance is still above $200 and the host approves. Where do you post?",
+          "options": [
+            "#secret-cc-vis and #cc-extensions",
+            "#cc-extensions only",
+            "The phone support channel",
+            "Nowhere if the Intercom note is complete"
+          ],
+          "correct_index": 0,
+          "duration": 20
+        },
+        {
+          "question": "You take over a host conversation a colleague started. What should your opening include?",
+          "options": [
+            "Only \"Thanks for approving!\"",
+            "Your first name only",
+            "Your name, ZEVO Customer Care, and acknowledgment of the earlier coordination",
+            "A request for the host to repeat the details"
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "A colleague already got the host's conditional approval in another chat. The host messages you about it. What is the best response?",
+          "options": [
+            "\"We're working on it.\" Then close",
+            "Acknowledge the approval, state what is still pending, and give a specific update",
+            "Ask the host to approve again",
+            "Tell the host to wait for your colleague"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "A guest pays after you asked the host to confirm the extension is still allowed, and confirmation arrives. What must happen before you close the host chat?",
+          "options": [
+            "Nothing, the guest has the extension",
+            "Wait for the host to ask",
+            "Add a Slack reaction",
+            "Tell the host about the payment and the confirmation"
+          ],
+          "correct_index": 3,
+          "duration": 30
+        },
+        {
+          "question": "A host declines an extension and asks for next-day retrieval of a ZEVO Concierge vehicle in Austin region. What do you do?",
+          "options": [
+            "Tell the host to arrange it themselves",
+            "Only tell the guest the extension was denied",
+            "Acknowledge, notify Austin Operations with booking details and date, and document it",
+            "Promise a pickup time yourself"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "A guest's account is frozen due to a new payment dispute. Which guidance is complete?",
+          "options": [
+            "Obtain written bank confirmation that the dispute was withdrawn or closed, submit it for review, and return the vehicle within 24 hours",
+            "Make another payment to lift the freeze",
+            "Call the bank; the freeze lifts automatically",
+            "Wait 24 hours and message again"
+          ],
+          "correct_index": 0,
+          "duration": 30
+        },
+        {
+          "question": "That guest still has to complete the dispute steps. How do you close?",
+          "options": [
+            "\"It looks like your concern is resolved.\"",
+            "Close without a message",
+            "State that the review is pending and what the guest must still do",
+            "\"Your account will be cleared shortly.\""
+          ],
+          "correct_index": 2,
+          "duration": 20
+        },
+        {
+          "question": "An extension is approved but the system will not let you add it yet. What goes in the note?",
+          "options": [
+            "\"Extension approved.\"",
+            "\"Extension approved, not yet added due to system timing. Please add once eligible,\" plus balance, payments and approval source",
+            "Nothing until it is added",
+            "The guest's message only"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "The guest has paid part of the balance and promised two more payments. How should override notes read?",
+          "options": [
+            "Promised amounts only",
+            "Total balance only",
+            "\"See Intercom\"",
+            "Verified amount under \"Paid\" and upcoming commitments under \"To Pay\""
+          ],
+          "correct_index": 3,
+          "duration": 20
+        },
+        {
+          "question": "You finish host and guest outreach for one extension. Which is correct documentation?",
+          "options": [
+            "Each note has its own chat link and the related chat link, links are tested, and chats are assigned",
+            "The guest link in one note is enough",
+            "Links are optional if the Slack post exists",
+            "Outbound host chats can stay unassigned"
+          ],
+          "correct_index": 0,
+          "duration": 30
+        },
+        {
+          "question": "A guest says they are stuck, sick and losing earnings without access. You apply the approved extension. What completes the handling?",
+          "options": [
+            "Send the new termination time and close",
+            "Ask for a survey rating",
+            "Show empathy, share the update, and check that vehicle access works before closing",
+            "Refer them to the host for access"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "A weekly rate change needs a price difference applied. What is the better handling?",
+          "options": [
+            "Add an incidental for the difference without asking",
+            "Confirm the guest understands the rate change before processing any changes",
+            "Process first and explain later",
+            "Ask the host to charge the guest directly"
+          ],
+          "correct_index": 1,
+          "duration": 30
+        },
+        {
+          "question": "A guest reports a damaged tire and submits photos. The host recommends necessary repairs. What additional action is required?",
+          "options": [
+            "Close the conversation once the host approves",
+            "Document the concern in the guest's User Notes only",
+            "Reinforce the appropriate safety precautions and document the issue, host coordination, and pending repair status in ZOMP Vehicle Notes",
+            "Wait until the repairs are completed before documenting the concern"
+          ],
+          "correct_index": 2,
+          "duration": 30
+        },
+        {
+          "question": "You remove a PIN-to-Drive restriction after verifying that the guest has fulfilled the approved payment arrangement. What should the documentation include?",
+          "options": [
+            "PIN-to-Drive status, outcome of the review, original Slack reminder link, and relevant Intercom link",
+            "Only the amount paid by the guest",
+            "A note stating \"PIN removed\"",
+            "Only the current Intercom link"
+          ],
+          "correct_index": 0,
+          "duration": 30
+        },
+        {
+          "question": "You are preparing an extension approval request. A previous note indicates that the booking tenure is more than 30 days. What should you do?",
+          "options": [
+            "Copy the information from the previous request",
+            "Leave the booking tenure blank",
+            "Ask the guest how long they have been renting",
+            "Verify the booking start date in ZOMP and ensure the region, charging interval, and booking tenure are accurate before submitting the request"
+          ],
+          "correct_index": 3,
+          "duration": 30
+        }
+      ]
     }
   ]
 }
